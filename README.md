@@ -14,4 +14,6 @@ This repository is used to learn AI agent delivery workflow.
 
 ## Rule
 
-AI must not work directly on main branch.
+- AI must not work directly on main branch.
+- AI must not merge without owner review.
+- CI must pass before merge.
